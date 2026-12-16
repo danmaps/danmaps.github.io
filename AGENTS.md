@@ -111,14 +111,13 @@ High-fit topics include:
 
 - generic listicles
 - fake confidence
+- forced negation / contrastive "not X, but Y" framing (state what something is directly instead of defining it by what it is not first, e.g. avoid *"The point is not X. The point is Y."*, *"This isn't just X—it's Y"*, or contrastive *"X, not Y"* headings)
+- overused AI vocabulary (`quietly`, `honest`, `grounded`, `delve`, `tapestry`, `reimagine`, `landscape`, `underscores`, `testament`, `nuanced`)
+- repetitive anaphora / staccato triads (*"Here is X. Here is Y. Here is Z."*) and dramatic one-line mic-drop paragraphs
 - overuse of em dashes and slogan-y lines
+- stiff prose with zero contractions (use natural contractions like `don't`, `isn't`, `won't` where they fit)
 - corporate assistant tone
 - bloated introductions
 - publishing without review
 - writing that sounds tidy but does not help Danny think or feel anything
-nce
-- overuse of em dashes and slogan-y lines
-- corporate assistant tone
-- bloated introductions
-- publishing without review
-w
+- apply these same rules to summaries, image captions, and text rendered inside generated diagrams
