@@ -10,6 +10,8 @@ summary: "AI enablement should create room for experimentation, but its real tes
 layout: rich
 ---
 
+<img src="/static/images/ai-enablement-needs-a-point-hero.jpg" alt="Abstract retro-futuristic illustration of scattered geometric shapes and light trails passing through a translucent prism and drafting dial into parallel blue and gold vector lines converging on a single bright target point" width="1344" height="756" fetchpriority="high" style="width:100%; height:auto; display:block; margin: 12px 0 18px 0; border-radius: 12px;" />
+
 AI enablement is often treated like a tour of a new shopping mall.
 
 Here is the new assistant. Here is the new model. Here is the new agent builder. Here is a prompt library, a webinar, an office hour, and a dozen examples of things you could try.
@@ -35,6 +37,13 @@ Kicking the tires is how people develop intuition. It is how they learn that a t
 The problem is pretending that this is the whole program.
 
 Excitement is a good starting signal. It is not a business case.
+
+<figure>
+  <a href="/static/images/ai-enablement-play-to-proof-timeline.jpg">
+    <img src="/static/images/ai-enablement-play-to-proof-timeline.jpg" alt="Timeline diagram titled From play to proof showing four stages: 01 Bounded Play (kick the tires, build intuition), 02 Focused Task (pick painful work, define good output), 03 Measured Proof (compare to baseline, verify independent reuse), and 04 Honest Decision (expand or improve, route or stop), with a dashed common trap detour below Play showing stalling in endless demos, workshops, and attendance counts." width="1248" height="832" loading="lazy" style="width: 100%; height: auto;" />
+  </a>
+  <figcaption>From play to proof: enablement works when early exploration narrows into a real task, measured evidence, and an explicit decision rather than looping on demos. Open the image for a larger view.</figcaption>
+</figure>
 
 ## Start with the task, not the tool
 
@@ -108,6 +117,13 @@ After testing a workflow, the organization should be able to choose among a smal
 2. **Improve it.** The idea is promising, but the quality, integration, or usability is not ready.
 3. **Route it elsewhere.** The need is real, but it belongs with an existing engineering, data, or platform team.
 4. **Stop it.** The value is too small, the risk is too high, or the problem was never important enough.
+
+<figure>
+  <a href="/static/images/ai-enablement-four-outcomes.jpg">
+    <img src="/static/images/ai-enablement-four-outcomes.jpg" alt="Routing diagram titled Every experiment needs an exit showing a Tested Workflow branching into four honest decisions: 01 Expand (measured value, clear owner, understood risks), 02 Improve (promising idea, quality or usability not ready), 03 Route elsewhere (real need belonging with a platform or data team), and 04 Stop (value too small or risk too high, close cleanly)." width="1248" height="832" loading="lazy" style="width: 100%; height: auto;" />
+  </a>
+  <figcaption>Every tested workflow should end in a clear routing decision, including closing it cleanly when the value is not there. Open the image for a larger view.</figcaption>
+</figure>
 
 Stopping is part of a healthy enablement program. Otherwise every pilot becomes a permanent pet project, and every enthusiastic demo quietly adds to the maintenance queue.
 
