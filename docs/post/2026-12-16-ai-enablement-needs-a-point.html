@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="darkreader-lock">
+    <title>AI Enablement Needs a Point</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="shortcut icon" href="/static/favicon.svg">
+
+    
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+>
+<link rel="stylesheet" href="/static/map-embed.css">
+<link rel="stylesheet" href="/static/post-reading.css">
+<style>pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.codehilite .hll { background-color: #49483e }
+.codehilite .c { color: #959077 } /* Comment */
+.codehilite .err { color: #ED007E; background-color: #1E0010 } /* Error */
+.codehilite .esc { color: #F8F8F2 } /* Escape */
+.codehilite .g { color: #F8F8F2 } /* Generic */
+.codehilite .k { color: #66D9EF } /* Keyword */
+.codehilite .l { color: #AE81FF } /* Literal */
+.codehilite .n { color: #F8F8F2 } /* Name */
+.codehilite .o { color: #FF4689 } /* Operator */
+.codehilite .x { color: #F8F8F2 } /* Other */
+.codehilite .p { color: #F8F8F2 } /* Punctuation */
+.codehilite .ch { color: #959077 } /* Comment.Hashbang */
+.codehilite .cm { color: #959077 } /* Comment.Multiline */
+.codehilite .cp { color: #959077 } /* Comment.Preproc */
+.codehilite .cpf { color: #959077 } /* Comment.PreprocFile */
+.codehilite .c1 { color: #959077 } /* Comment.Single */
+.codehilite .cs { color: #959077 } /* Comment.Special */
+.codehilite .gd { color: #FF4689 } /* Generic.Deleted */
+.codehilite .ge { color: #F8F8F2; font-style: italic } /* Generic.Emph */
+.codehilite .ges { color: #F8F8F2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.codehilite .gr { color: #F8F8F2 } /* Generic.Error */
+.codehilite .gh { color: #F8F8F2 } /* Generic.Heading */
+.codehilite .gi { color: #A6E22E } /* Generic.Inserted */
+.codehilite .go { color: #66D9EF } /* Generic.Output */
+.codehilite .gp { color: #FF4689; font-weight: bold } /* Generic.Prompt */
+.codehilite .gs { color: #F8F8F2; font-weight: bold } /* Generic.Strong */
+.codehilite .gu { color: #959077 } /* Generic.Subheading */
+.codehilite .gt { color: #F8F8F2 } /* Generic.Traceback */
+.codehilite .kc { color: #66D9EF } /* Keyword.Constant */
+.codehilite .kd { color: #66D9EF } /* Keyword.Declaration */
+.codehilite .kn { color: #FF4689 } /* Keyword.Namespace */
+.codehilite .kp { color: #66D9EF } /* Keyword.Pseudo */
+.codehilite .kr { color: #66D9EF } /* Keyword.Reserved */
+.codehilite .kt { color: #66D9EF } /* Keyword.Type */
+.codehilite .ld { color: #E6DB74 } /* Literal.Date */
+.codehilite .m { color: #AE81FF } /* Literal.Number */
+.codehilite .s { color: #E6DB74 } /* Literal.String */
+.codehilite .na { color: #A6E22E } /* Name.Attribute */
+.codehilite .nb { color: #F8F8F2 } /* Name.Builtin */
+.codehilite .nc { color: #A6E22E } /* Name.Class */
+.codehilite .no { color: #66D9EF } /* Name.Constant */
+.codehilite .nd { color: #A6E22E } /* Name.Decorator */
+.codehilite .ni { color: #F8F8F2 } /* Name.Entity */
+.codehilite .ne { color: #A6E22E } /* Name.Exception */
+.codehilite .nf { color: #A6E22E } /* Name.Function */
+.codehilite .nl { color: #F8F8F2 } /* Name.Label */
+.codehilite .nn { color: #F8F8F2 } /* Name.Namespace */
+.codehilite .nx { color: #A6E22E } /* Name.Other */
+.codehilite .py { color: #F8F8F2 } /* Name.Property */
+.codehilite .nt { color: #FF4689 } /* Name.Tag */
+.codehilite .nv { color: #F8F8F2 } /* Name.Variable */
+.codehilite .ow { color: #FF4689 } /* Operator.Word */
+.codehilite .pm { color: #F8F8F2 } /* Punctuation.Marker */
+.codehilite .w { color: #F8F8F2 } /* Text.Whitespace */
+.codehilite .mb { color: #AE81FF } /* Literal.Number.Bin */
+.codehilite .mf { color: #AE81FF } /* Literal.Number.Float */
+.codehilite .mh { color: #AE81FF } /* Literal.Number.Hex */
+.codehilite .mi { color: #AE81FF } /* Literal.Number.Integer */
+.codehilite .mo { color: #AE81FF } /* Literal.Number.Oct */
+.codehilite .sa { color: #E6DB74 } /* Literal.String.Affix */
+.codehilite .sb { color: #E6DB74 } /* Literal.String.Backtick */
+.codehilite .sc { color: #E6DB74 } /* Literal.String.Char */
+.codehilite .dl { color: #E6DB74 } /* Literal.String.Delimiter */
+.codehilite .sd { color: #E6DB74 } /* Literal.String.Doc */
+.codehilite .s2 { color: #E6DB74 } /* Literal.String.Double */
+.codehilite .se { color: #AE81FF } /* Literal.String.Escape */
+.codehilite .sh { color: #E6DB74 } /* Literal.String.Heredoc */
+.codehilite .si { color: #E6DB74 } /* Literal.String.Interpol */
+.codehilite .sx { color: #E6DB74 } /* Literal.String.Other */
+.codehilite .sr { color: #E6DB74 } /* Literal.String.Regex */
+.codehilite .s1 { color: #E6DB74 } /* Literal.String.Single */
+.codehilite .ss { color: #E6DB74 } /* Literal.String.Symbol */
+.codehilite .bp { color: #F8F8F2 } /* Name.Builtin.Pseudo */
+.codehilite .fm { color: #A6E22E } /* Name.Function.Magic */
+.codehilite .vc { color: #F8F8F2 } /* Name.Variable.Class */
+.codehilite .vg { color: #F8F8F2 } /* Name.Variable.Global */
+.codehilite .vi { color: #F8F8F2 } /* Name.Variable.Instance */
+.codehilite .vm { color: #F8F8F2 } /* Name.Variable.Magic */
+.codehilite .il { color: #AE81FF } /* Literal.Number.Integer.Long */</style>
+
+
+    <!-- Prism CSS (for code highlighting) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+
+</head>
+<body class="bg-dark post-page">
+    
+    <header class="bg-dark py-3">
+        <div class="container bg-dark" id="header-container">
+            <div class="d-flex justify-content-between align-items-center">
+                <a href="https://dannymcvey.com/" class="home-link text-light"><h2>Danny McVey</h2></a>
+                <nav class="site-nav" aria-label="Primary navigation">
+                    <a href="https://dannymcvey.com/#gis-agent-skills" class="about-link btn btn-outline-light">GIS Agent Skills</a>
+                    <a href="https://dannymcvey.com/experiments/" class="about-link btn btn-outline-light">Experiments</a>
+                    <a href="/" class="about-link btn btn-outline-light">Blog</a>
+                    <a href="https://github.com/danmaps" class="about-link btn btn-outline-light">GitHub</a>
+                    <a href="https://dannymcvey.com/contact/" class="about-link about-link-cta btn btn-outline-light">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-4 post-main">
+        
+<!-- Scroll progress indicator -->
+<div class="scroll-progress"></div>
+
+<!-- Post header -->
+<header class="post-hero">
+    <a href="/" class="post-back-link">Back to blog</a>
+    
+    <div class="post-kicker-row">
+        
+        <a class="post-kicker" href="/tag/ai.html">AI</a>
+        
+        <a class="post-kicker" href="/tag/work.html">Work</a>
+        
+        <a class="post-kicker" href="/tag/automation.html">Automation</a>
+        
+    </div>
+    
+    <h1>AI Enablement Needs a Point</h1>
+    <div class="post-meta-bar">
+        
+        <time datetime="2026-12-16">December 16, 2026</time>
+        
+        
+        <span class="separator">·</span>
+        <span class="reading-time">5 min read</span>
+        
+    </div>
+</header>
+
+<!-- Table of contents (auto-populated by JS) -->
+<nav class="post-toc">
+    <details>
+        <summary>Contents</summary>
+        <ol id="post-toc-list"></ol>
+    </details>
+</nav>
+
+<!-- Article body -->
+<article class="post-reading">
+    <p>AI enablement is often treated like a tour of a new shopping mall.</p>
+<p>Here is the new assistant. Here is the new model. Here is the new agent builder. Here is a prompt library, a webinar, an office hour, and a dozen examples of things you could try.</p>
+<p>Some of that is useful. Some of it is fun. A little bit of it is necessary.</p>
+<p>But enablement cannot stop at helping people try things.</p>
+<p>The point is not to create a workforce that has kicked the tires on every new AI tool. The point is to help people accomplish important work better.</p>
+<p>That sounds obvious, but the distinction matters because experimentation and value are not the same thing.</p>
+<h2 id="the-play-phase-is-realand-limited">The play phase is real—and limited</h2>
+<p>When a new tool arrives, people need space to play with it.</p>
+<p>They need to discover what it can do, what it cannot do, and where the rough edges are. They need low-stakes examples that make the technology less mysterious. They need to see a few surprising results before they can start asking better questions.</p>
+<p>I do not think this phase should be dismissed.</p>
+<p>Kicking the tires is how people develop intuition. It is how they learn that a tool is good at summarizing but unreliable at extracting a complete table. It is how they discover that an agent can draft a useful script but still needs a human to inspect the assumptions. It is how a vague technology conversation becomes concrete.</p>
+<p>The problem is pretending that this is the whole program.</p>
+<p>Excitement is a good starting signal. It is not a business case.</p>
+<h2 id="start-with-the-task-not-the-tool">Start with the task, not the tool</h2>
+<p>The more useful question is not:</p>
+<blockquote>
+<p>What can this AI tool do?</p>
+</blockquote>
+<p>It is:</p>
+<blockquote>
+<p>Which task is painful, repetitive, expensive, slow, or error-prone enough that improving it would matter?</p>
+</blockquote>
+<p>That change in framing is small, but it changes the work.</p>
+<p>Instead of demonstrating a tool and asking people to imagine applications, an enablement program can begin with the workflow:</p>
+<ul>
+<li>What is the person trying to accomplish?</li>
+<li>What inputs do they start with?</li>
+<li>Where does the work slow down?</li>
+<li>What does a good result look like?</li>
+<li>What errors or rework are unacceptable?</li>
+<li>Who has the authority to approve the result?</li>
+</ul>
+<p>Only then does it make sense to decide whether AI belongs in the process—and which tool is appropriate.</p>
+<p>Sometimes the answer will be a copilot. Sometimes it will be a small script, a better template, a data cleanup, or no new technology at all.</p>
+<p>That is not a failure of AI enablement. It is evidence that the program is solving problems instead of distributing gadgets.</p>
+<h2 id="roi-is-not-a-dirty-word">ROI is not a dirty word</h2>
+<p>There is a tendency to treat return on investment as too crude for early AI work. The technology is new, the benefits are diffuse, and not every improvement can be reduced to a neat dollar figure.</p>
+<p>All of that is true.</p>
+<p>It still does not remove the need to ask whether the work is worth doing.</p>
+<p>ROI does not have to mean pretending that every saved minute becomes cash in a budget. It can mean measuring a few grounded things:</p>
+<ul>
+<li>time required to complete a task</li>
+<li>volume of work completed</li>
+<li>rework or error rates</li>
+<li>repeat usage after the demonstration ends</li>
+<li>support and maintenance effort</li>
+<li>whether the owner would choose the new workflow again</li>
+</ul>
+<p>The important thing is to establish a baseline and compare it with something. If a workflow used to take an hour and now takes fifteen minutes with the same quality, that is useful evidence. If people attend a workshop, applaud the examples, and never use the tool again, that is also evidence.</p>
+<p>The second result may still justify more discovery. It does not justify declaring success.</p>
+<h2 id="adoption-is-not-attendance">Adoption is not attendance</h2>
+<p>One of the easiest mistakes in enablement is measuring reach instead of usefulness.</p>
+<p>Attendance counts tell us that people showed up. They do not tell us that the session changed how anyone works.</p>
+<p>The stronger signal is independent reuse.</p>
+<p>Can someone complete the task later without the instructor sitting beside them? Do they use the workflow again when the original example is no longer in front of them? Can they explain when the output needs review or when the tool should not be used?</p>
+<p>That is closer to adoption.</p>
+<p>Even then, adoption is not the final measure. A workflow can be popular and still not matter much. The real question is whether it improves an outcome that someone cares about.</p>
+<h2 id="enablement-should-end-in-a-decision">Enablement should end in a decision</h2>
+<p>Every serious experiment should have a next decision attached to it.</p>
+<p>After testing a workflow, the organization should be able to choose among a small number of honest outcomes:</p>
+<ol>
+<li><strong>Expand it.</strong> The workflow produces measurable value, the risks are understood, and someone owns the ongoing support.</li>
+<li><strong>Improve it.</strong> The idea is promising, but the quality, integration, or usability is not ready.</li>
+<li><strong>Route it elsewhere.</strong> The need is real, but it belongs with an existing engineering, data, or platform team.</li>
+<li><strong>Stop it.</strong> The value is too small, the risk is too high, or the problem was never important enough.</li>
+</ol>
+<p>Stopping is part of a healthy enablement program. Otherwise every pilot becomes a permanent pet project, and every enthusiastic demo quietly adds to the maintenance queue.</p>
+<h2 id="the-boring-version-is-probably-the-valuable-version">The boring version is probably the valuable version</h2>
+<p>The best AI enablement work may not look especially futuristic.</p>
+<p>It may look like taking one recurring task, documenting the current process, testing a narrow intervention, and checking the result with the person who owns the work.</p>
+<p>It may involve a spreadsheet, a script, a prompt, a small integration, or a carefully bounded agent. It may not produce a dramatic before-and-after video.</p>
+<p>But if it saves time without reducing quality, gets reused by the team, and has a clear owner, it is doing something more important than creating a moment of excitement.</p>
+<p>It is earning trust.</p>
+<p>That is the standard I want AI enablement to move toward: make room for curiosity, but connect curiosity to a real task. Let people play, but do not confuse play with proof. Measure value in the ordinary language of work—time, quality, reuse, cost, and judgment.</p>
+<p>The tools will keep changing.</p>
+<p>The task still has to get done.</p>
+</article>
+
+<!-- Tags -->
+
+<footer class="post-tags-footer">
+    
+    <a class="post-tag" href="/tag/ai.html">AI</a>
+    
+    <a class="post-tag" href="/tag/work.html">Work</a>
+    
+    <a class="post-tag" href="/tag/automation.html">Automation</a>
+    
+</footer>
+
+
+<script src="/static/copy-code.js"></script>
+<script src="/static/post-reading.js"></script>
+
+    </main>
+
+    <footer class="bg-dark py-3">
+        <div class="container text-center text-light", id="footer-container">
+            <p>&copy; <span id="copyright-year"></span> Danny McVey. All rights reserved.</p>
+            <p><a href="https://ko-fi.com/dannymcvey" target="_blank" rel="noopener noreferrer">Support this work on Ko-fi</a></p>
+        </div>
+    </footer>
+
+    <script>
+      (function(){
+        var el = document.getElementById('copyright-year');
+        if (el) el.textContent = new Date().getFullYear();
+      })();
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js" defer></script>
+    
+<script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+></script>
+<script src="/static/map-embed.js"></script>
+
+</body>
+</html>
