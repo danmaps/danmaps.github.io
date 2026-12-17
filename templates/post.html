@@ -64,6 +64,22 @@
 </footer>
 {% endif %}
 
+<!-- Email subscribe -->
+<footer class="post-subscribe">
+    <form
+        action="https://buttondown.com/api/emails/embed-subscribe/dannymcvey"
+        method="post"
+        class="embeddable-buttondown-form"
+    >
+        <label for="bd-email">Get new posts by email</label>
+        <div class="post-subscribe-row">
+            <input type="email" name="email" id="bd-email" placeholder="you@example.com" required>
+            <input type="hidden" name="embed" value="1">
+            <input type="submit" value="Subscribe">
+        </div>
+    </form>
+</footer>
+
 <script src="{{ url_for('static', filename='copy-code.js') }}"></script>
 <script src="{{ url_for('static', filename='post-reading.js') }}"></script>
 {% endblock %}

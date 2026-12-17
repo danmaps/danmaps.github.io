@@ -570,3 +570,30 @@ html {
 .post-reading h3 {
     scroll-margin-top: 2rem;
 }
+
+/* --- Email subscribe form --- */
+.post-subscribe {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border, #ddd);
+}
+.post-subscribe label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+}
+.post-subscribe-row {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+.post-subscribe input[type="email"] {
+    flex: 1 1 14rem;
+    padding: 0.55rem 0.75rem;
+    font: inherit;
+}
+.post-subscribe input[type="submit"] {
+    padding: 0.55rem 1.1rem;
+    font: inherit;
+    cursor: pointer;
+}
