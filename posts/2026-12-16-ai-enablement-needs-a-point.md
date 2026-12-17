@@ -2,7 +2,6 @@
 title: "AI Enablement Needs a Point"
 date: 2026-12-16
 tags:
-- Draft
 - AI
 - Work
 - Automation
