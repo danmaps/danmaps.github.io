@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -82,9 +83,20 @@ def build_feed() -> dict:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--preserve-generated-at-from",
+        type=Path,
+        help="Reuse the timestamp from an existing feed when checking generated output.",
+    )
+    args = parser.parse_args()
+    feed = build_feed()
+    if args.preserve_generated_at_from:
+        reference = json.loads(args.preserve_generated_at_from.read_text(encoding="utf-8"))
+        feed["generated_at"] = reference["generated_at"]
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(
-        json.dumps(build_feed(), indent=2, ensure_ascii=False) + "\n",
+        json.dumps(feed, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
     print(f"Wrote {OUTPUT_PATH.relative_to(ROOT)}")

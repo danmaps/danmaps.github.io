@@ -26,7 +26,9 @@ jobs:
 
       - name: Run freeze.py
         run: |
+          cp docs/latest-posts.json "$RUNNER_TEMP/latest-posts.json"
           python freeze.py
+          python scripts/build_latest_posts_feed.py --preserve-generated-at-from "$RUNNER_TEMP/latest-posts.json"
           # Keep Pages behavior stable if you're serving /docs directly.
           # (GitHub Pages disables Jekyll when a .nojekyll file exists.)
           touch docs/.nojekyll
@@ -34,7 +36,7 @@ jobs:
       - name: Ensure generated output is committed
         run: |
           if [ -n "$(git status --porcelain)" ]; then
-            echo "Generated output is out of date. Run: python freeze.py and commit the changes (typically docs/)."
+            echo "Generated output is out of date. Run: ./scripts/freeze_and_stage.sh and commit the changes (typically docs/)."
             echo "--- git status --porcelain ---"
             git status --porcelain
             echo "--- git diff (stat) ---"
