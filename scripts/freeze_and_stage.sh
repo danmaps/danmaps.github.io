@@ -13,6 +13,7 @@ fi
 
 "$PYTHON_BIN" freeze.py
 touch docs/.nojekyll
+"$PYTHON_BIN" scripts/build_latest_posts_feed.py
 
 # Stage post markdown changes and all generated docs output.
 # This intentionally picks up new tag pages and other newly-created frozen files.

@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-17T19:40:10.583989+00:00",
+  "posts": [
+    {
+      "title": "AI Enablement Needs a Point",
+      "date": "2026-12-16",
+      "summary": "AI enablement needs room for experimentation, and then a clear test: did it actually improve a real task and produce measurable value?",
+      "url": "https://danmaps.github.io/post/2026-12-16-ai-enablement-needs-a-point.html"
+    },
+    {
+      "title": "The Self-Driving Company Needs a Driving Test",
+      "date": "2026-11-08",
+      "summary": "",
+      "url": "https://danmaps.github.io/post/2026-11-08-self-driving-company-driving-test.html"
+    },
+    {
+      "title": "Trying to Work at a Pace I Can Keep",
+      "date": "2026-10-29",
+      "summary": "I get fulfillment from work and sidequests, but I am spread too thin. AI makes it easier to keep things moving, and harder to let myself stop.",
+      "url": "https://danmaps.github.io/post/2026-10-29-working-at-a-sustainable-pace.html"
+    },
+    {
+      "title": "Tools Within Reach",
+      "date": "2026-09-25",
+      "summary": "Domain experts already know real problems. With curiosity, frameworks, and a few traditionally gatekept tools, they can increasingly turn that knowledge into useful software.",
+      "url": "https://danmaps.github.io/post/2026-09-25-tools-within-reach.html"
+    },
+    {
+      "title": "Graduated Engineering Rigor",
+      "date": "2026-09-25",
+      "summary": "AI makes tiny bespoke apps cheap enough to be disposable. Engineering rigor should increase with consequence, dependence, and lifespan instead of treating every experiment like enterprise software.",
+      "url": "https://danmaps.github.io/post/2026-09-25-graduated-engineering-rigor.html"
+    },
+    {
+      "title": "The Human Stays Sequential",
+      "date": "2026-09-10",
+      "summary": "Parallel coding agents change the shape of software development, not just its speed. Implementation can happen concurrently, but defining work, reviewing it, and deciding what belongs still depend on my attention.",
+      "url": "https://danmaps.github.io/post/2026-09-10-the-human-stays-sequential.html"
+    },
+    {
+      "title": "GIS from Scratch: Reinventing Web GIS Without External Libraries",
+      "date": "2026-09-10",
+      "summary": "",
+      "url": "https://danmaps.github.io/post/2026-09-10-gis-from-scratch.html"
+    },
+    {
+      "title": "Your ArcPy Script Is Becoming Software. Treat It Like Software.",
+      "date": "2026-09-04",
+      "summary": "ArcPy scripts have a habit of becoming software. A practical guide to recognizing that transition and adding just enough structure: configuration, logging, testing boundaries, and a project layout that can grow with the work.",
+      "url": "https://danmaps.github.io/post/2026-09-04-your-arcpy-script-is-becoming-software.html"
+    }
+  ]
+}
