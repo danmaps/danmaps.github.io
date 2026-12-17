@@ -46,7 +46,8 @@ class ArticleTests(unittest.TestCase):
 
     def test_published_post_is_listed_in_public_indexes(self):
         client = app.test_client()
-        for path in ['/', '/all-posts.html', '/tag/gis.html', '/tag/systems.html']:
+        # `/` only displays the 6 most recent published posts, so check full public indexes here.
+        for path in ['/all-posts.html', '/tag/gis.html', '/tag/systems.html']:
             self.assertIn(SLUG, client.get(path).text)
         self.assertNotIn(SLUG, client.get('/drafts.html').text)
 
